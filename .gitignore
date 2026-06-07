@@ -30,6 +30,7 @@ paint_gemini/
 paint_l_r/
 gemini_exp/
 stint_cache/
+cache/*.json
 shot_chart*.py
 zone_diagnostic.png
 shot_chart_diagnostic*.png
