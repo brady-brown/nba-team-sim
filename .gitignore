@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large / irrelevant files — not needed for the Streamlit app
+*.png
+*.ipynb
+app.py
+app_seasons.py
+analysis.py
+nba_lineup.py
+nba_rapm.py
+nba_stints.py
+nba_salaries_2025.csv
+_archive/
+files/
+files-2/
+files_2/
+only_zones/
+output/
+paint_gemini/
+paint_l_r/
+gemini_exp/
+stint_cache/
+shot_chart*.py
+zone_diagnostic.png
+shot_chart_diagnostic*.png
